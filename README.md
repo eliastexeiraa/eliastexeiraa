@@ -1,5 +1,4 @@
-## Hi there 👋
-## 💻 Hola, soy Elias Texeira  
+## 💻 Hola, soy Elias Texeira 👋 
 
 🎓 Estudiante de **Datos y Negocios** en la **Universidad Católica del Uruguay**  
 🚀 En aprendizaje continuo  
